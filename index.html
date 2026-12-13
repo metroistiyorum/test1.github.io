@@ -563,6 +563,19 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
     object-fit: contain;
 }
 
+.hat-butonu:has(#t_sakaryaB1) {
+    gap: 12px;
+}
+
+.hat-butonu:has(#t_sakaryaB1) img {
+    width: auto;
+    height: 36px;
+    max-width: 115px;
+    margin-left: auto;
+    border-radius: 6px;
+    object-fit: contain;
+}
+    
 .hat-butonu.alt-buton:has(img[src="./img/Kocaeli_Metro_logo.svg"]) {
     height: 60px;
     align-items: center;
@@ -829,8 +842,8 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
             <img src="./img/Ankara_Metro_Logo.svg" alt="Ankara" style="border-radius: 0;">
         </div>
         <div class="alt-kollar" id="ankaraProjeAltKollar">
-            <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'ANK_M4_KUZEY', '#EDAF2E')"><span id="t_ankM4Kuzey"></span><img src="./img/Ankara_Metro_Logo.svg" alt="M4 Kuzey Logosu" style="border-radius: 0;"></div></div>
-            <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'ANK_M4_GUNEY', '#EDAF2E')"><span id="t_ankM4Guney"></span><img src="./img/Ankara_Metro_Logo.svg" alt="M4 Güney Logosu" style="border-radius: 0;"></div></div>
+            <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'ANK_M4_KUZEY', '#EDAF2E')"><span id="t_ankM4Kuzey"></span><img src="./img/Ankara_M4_Metro_Hattı_Logosu.svg.webp" alt="M4 Kuzey Logosu" style="border-radius: 0;"></div></div>
+            <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'ANK_M4_GUNEY', '#EDAF2E')"><span id="t_ankM4Guney"></span><img src="./img/Ankara_M4_Metro_Hattı_Logosu.svg.webp" alt="M4 Güney Logosu" style="border-radius: 0;"></div></div>
             <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'ANK_M2_M3_BAG', '#EDAF2E')"><span id="t_ankM2M3Bag"></span><img src="./img/u_logo.png" alt="M2-M3 Bağlantı Logosu" style="border-radius: 0;"></div></div>
             <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'ANK_M2_BATI', '#EDAF2E')"><span id="t_ankM2Bati"></span><img src="./img/Ankara_M2_Metro_Hattı_Logosu.svg.webp" alt="M2 Batı Logosu" style="border-radius: 0;"></div></div>
             <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'ANK_M2_BAGLICA', '#EDAF2E')"><span id="t_ankM2Baglica"></span><img src="./img/Ankara_M6_Metro_Hattı_Logosu.svg.webp" alt="M2 Bağlıca Uzatması Logosu" style="border-radius: 0;"></div></div>
@@ -1116,7 +1129,7 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
             <div class="alt-buton-wrapper">
                 <div class="hat-butonu alt-buton" onclick="haritaAc(event, 'TRA_T1', '#00A8E1')">
                     <span id="t_traT1"></span>
-                    <img src="./img/u_logosu.png" alt="T4 Logosu" style="border-radius: 0;">
+                    <img src="./img/u_logo.png" alt="T4 Logosu" style="border-radius: 0;">
                 </div>
             </div>
         </div>
@@ -1149,7 +1162,7 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
             <div class="alt-buton-wrapper">
                 <div class="hat-butonu alt-buton" onclick="haritaAc(event, 'SKR_B1', '#00A8E1')">
                     <span id="t_sakaryaB1"></span>
-                    <img src="./img/tcdd_logo.png" alt="SKR_B1" style="border-radius: 0;">
+                    <img src="./img/adaray.png" alt="SKR_B1" style="border-radius: 0;">
                 </div>
             </div>
         </div>
