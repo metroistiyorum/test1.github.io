@@ -552,6 +552,17 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
     margin-left: auto;
     border-radius: 10px;
     object-fit: contain;
+    
+.hat-butonu:has(#t_eskisehir) img {
+    width: auto;
+    height: 30px;
+    max-width: 115px;
+    margin-left: auto;
+    border-radius: 0;
+    object-fit: contain;
+}
+
+    
 }
 .hat-butonu.alt-buton:has(img[src="./img/Kocaeli_Metro_logo.svg"]) {
     height: 60px;
@@ -1029,7 +1040,7 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
             <div class="alt-buton-wrapper">
                 <div class="hat-butonu alt-buton" onclick="haritaAc(event, 'ESK', '#00A8E1')">
                     <span id="t_eskisehir"></span>
-                    <img src="./img/Istanbul_Metro_Logo.svg" alt="Konya Tramvayı Logosu" style="border-radius: 0;">
+                    <img src="./img/estram.png" alt="Konya Tramvayı Logosu" style="border-radius: 0;">
                 </div>
             </div>
         </div>
