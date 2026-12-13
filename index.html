@@ -553,7 +553,18 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
     border-radius: 10px;
     object-fit: contain;
 }
+.hat-butonu:has(#t_ayban) {
+    gap: 12px;
+}
 
+.hat-butonu:has(#t_ayban) img {
+    width: auto;
+    height: 36px;
+    max-width: 115px;
+    margin-left: auto;
+    border-radius: 6px;
+    object-fit: contain;
+}
 .hat-butonu:has(#t_eskisehir) img {
     width: auto;
     height: 30px;
@@ -1193,7 +1204,7 @@ body { margin: 0; height: 100vh; display: flex; justify-content: center; align-i
             <img src="./img/tcdd_logo.png" alt="Aydın" style="border-radius: 0;">
         </div>
         <div class="alt-kollar" id="aydinIsletmeAltKollar">
-            <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'AYBAN', '#00A8E1')"><span id="t_ayban"></span><img src="./img/tcdd_logo.png" alt="AYBAN" style="border-radius: 0;"></div></div>
+            <div class="alt-buton-wrapper"><div class="hat-butonu alt-buton" onclick="haritaAc(event, 'AYBAN', '#00A8E1')"><span id="t_ayban"></span><img src="./img/ayban2.png" alt="AYBAN" style="border-radius: 0;"></div></div>
         </div>
     </div>
 </div>
